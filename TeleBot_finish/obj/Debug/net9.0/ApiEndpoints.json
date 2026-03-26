@@ -1,6 +1,6 @@
 [
   {
-    "ContainingType": "TeleBot_finish.Controllers.ChatTestController",
+    "ContainingType": "ChatTestController",
     "Method": "Test",
     "RelativePath": "api/chat/test",
     "HttpMethod": "POST",
@@ -9,7 +9,7 @@
     "Parameters": [
       {
         "Name": "request",
-        "Type": "TeleBot_finish.Controllers.ChatTestRequest",
+        "Type": "ChatTestRequest",
         "IsRequired": true
       }
     ],

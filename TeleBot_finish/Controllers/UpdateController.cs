@@ -9,7 +9,7 @@ namespace TeleBot_finish.Controllers
     public class UpdateController(TelegramUpdateProcessor processor) : ControllerBase
     {
         [HttpPost]
-        public async Task<IActionResult> Post([FromBody] Update update)
+        public async Task<Microsoft.AspNetCore.Mvc.IActionResult> Post([FromBody] Update update)
         {
             _ = Task.Run(() => processor.HandleAsync(update));
             return Ok();

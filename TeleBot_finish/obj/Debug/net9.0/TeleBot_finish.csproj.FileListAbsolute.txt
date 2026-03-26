@@ -39,3 +39,4 @@ C:\Users\Григорий\source\repos\TeleBot_finish\TeleBot_finish\bin\Debug\n
 C:\Users\Григорий\source\repos\TeleBot_finish\TeleBot_finish\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
 C:\Users\Григорий\source\repos\TeleBot_finish\TeleBot_finish\obj\Debug\net9.0\TeleBot_finish.MvcApplicationPartsAssemblyInfo.cs
 C:\Users\Григорий\source\repos\TeleBot_finish\TeleBot_finish\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\Григорий\source\repos\TeleBot_finish\TeleBot_finish\obj\Debug\net9.0\TeleBot_finish.sourcelink.json

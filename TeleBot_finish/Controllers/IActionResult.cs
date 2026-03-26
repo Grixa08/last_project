@@ -3,14 +3,14 @@ using Telegram.Bot.Types;
 
 namespace TeleBot_finish.Controllers
 {
-    public class ActionResult
+    public class IActionResult
     {
         [ApiController]
         [Route("api/[controller]")]
         public class UpdateController : ControllerBase
         {
             [HttpPost]
-            public async Task<IActionResult> Post([FromBody] Update update)
+            public async Task<Microsoft.AspNetCore.Mvc.IActionResult> Post([FromBody] Update update)
             {
                 Console.WriteLine("Hello");
                 return Ok();

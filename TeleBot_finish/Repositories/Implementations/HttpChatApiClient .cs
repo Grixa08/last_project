@@ -2,7 +2,6 @@
 using System.Net.Http.Headers;
 using TeleBot_finish.Repositories.Interfaces;
 using TeleBot_finish.Repositories.Models;
-using TeleBot_finish.settings;
 
 namespace TeleBot_finish.Repositories.Implementations
 {

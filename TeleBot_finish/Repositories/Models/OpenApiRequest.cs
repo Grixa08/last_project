@@ -12,6 +12,6 @@ namespace TeleBot_finish.Repositories.Models
 
         [JsonPropertyName("max_tokens")]
         public int MaxTokens { get; set; }
-
     }
+
 }

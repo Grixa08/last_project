@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TeleBot_finish")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4166a6be43667172605ef044160b01a8d440db9c")]
 [assembly: System.Reflection.AssemblyProductAttribute("TeleBot_finish")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TeleBot_finish")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
